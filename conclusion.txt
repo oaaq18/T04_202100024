@@ -1,0 +1,14 @@
+ 
+¿Qué aprendí con esta tarea? 
+Nuevas funcionalidades con la libreria math.
+¿Cómo crees que aplicarás este conocimiento en otro curso o en la vida profesional? 
+Optimizando problemas al darle uso a la libreria segun requiera.
+Conclusión 
+La creacion de una calculadora en la consola de java, en la que mediante dos (a y b) se realizan distintas operaciones matematicas dando uso de los operadores default (+,-,*,/) y de funcionalidades de la libreria math(sqrt, pow )
+ 
+ 
+ 
+ 
+ 
+ 
+ 
